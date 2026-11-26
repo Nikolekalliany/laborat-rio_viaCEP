@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta Dragon Ball</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="cartao-formulario">
+
+        <h2>Consulta de Personagens</h2>
+
+        <p class="instrucao">
+            Digite o nome de um personagem e clique em Buscar.
+        </p>
+
+        <form id="formulario-personagem">
+
+            <label for="campo-nome">Nome do personagem</label>
+
+            <div class="linha-busca">
+                <input
+                    type="text"
+                    id="campo-nome"
+                    placeholder="Ex: Goku, Vegeta..."
+                    required
+                >
+
+                <button type="submit" id="botao-buscar">
+                    Buscar
+                </button>
+            </div>
+
+            <span id="mensagem-status" class="mensagem"></span>
+
+            <div id="resultado">
+
+                <h2 id="nome-personagem"></h2>
+
+                <img id="imagem-personagem" src="" alt="Imagem do personagem">
+
+                <label>Gênero</label>
+                <input type="text" id="campo-genero" readonly>
+
+                <label>KI</label>
+                <input type="text" id="campo-ki" readonly>
+
+                <label>MAXKI</label>
+                <input type="text" id="campo-maxki" readonly>
+
+                <label>Raça</label>
+                <input type="text" id="campo-raca" readonly>
+
+                <label>Afiliação</label>
+                <input type="text" id="campo-afiliacao" readonly>
+
+            </div>
+
+        </form>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
